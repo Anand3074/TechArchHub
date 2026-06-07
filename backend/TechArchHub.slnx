@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TechArchHub.API/TechArchHub.API.csproj" />
+  <Project Path="TechArchHub.Core/TechArchHub.Core.csproj" />
+  <Project Path="TechArchHub.Infrastructure/TechArchHub.Infrastructure.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/bin/Debug/net10.0/TechArchHub.Core.deps.json
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/bin/Debug/net10.0/TechArchHub.Core.dll
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/bin/Debug/net10.0/TechArchHub.Core.pdb
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.AssemblyInfoInputs.cache
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.AssemblyInfo.cs
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.csproj.CoreCompileInputs.cache
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.dll
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/refint/TechArchHub.Core.dll
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/TechArchHub.Core.pdb
+/Users/anandsubramani/Developer/Verixa_Work/TechArchHub/backend/TechArchHub.Core/obj/Debug/net10.0/ref/TechArchHub.Core.dll

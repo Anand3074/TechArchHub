@@ -1,0 +1,6 @@
+@TechArchHub.API_HostAddress = http://localhost:5142
+
+GET {{TechArchHub.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
